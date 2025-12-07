@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+	<meta charset="utf-8">
+	<title>Jednostki notatka</title>
+	<meta name="author" content="Alina Piszczek">
+	<meta name="generator" content="Notepad++">
+	
+	<link rel="stylesheet" href="styles/jednostki_styl.css">
+</head>
+<body>
+	<h1>Jednostki w CSS</h1>
+	<h2>Wyróżniamy 2 rodzaje jednostek:</h2>
+	<ul>
+		<li><strong>bezwzględne</strong> - absolutne, nie zależą od niczego <em class="px">(px nie do końca, ponieważ może się różnić w zależności od rozmiaru ekranu)</em></li>
+		<li><strong>względne</strong> - zależą od czegoś</li>
+	</ul>
+
+	<h3>Jednostki bezwzględne:</h3>
+	<p><em>Najczęściej używane:</em></p>
+	<ul>
+		<li><strong>cm</strong> - centymetry</li>
+		<li><strong>mm</strong> - milimetry</li>
+		<li><strong>in</strong> - cale (1 cal = 96 pikseli = 2,54 cm)</li>
+		<li><strong>px</strong> - pixele (1 px = 1/96 cala) </li>
+	</ul>
+
+	<p><em>Rzadziej używane:</em></p>
+	<ul>
+		<li><strong>pt</strong> - punkty (1pt = 1/72 1 cala)</li>
+		<li><strong>pc</strong> - picas (1pc = 12 pt)</li>
+	</ul>
+	
+	<p class="kom">Używamy px do zawartości na komputerze, natomiast cm, mm, in, pt i pc zazwyczaj do druku.<p>
+	
+	<h3>Jednostki względne:</h3>
+	<ul class="wzgledne">
+		<li><strong>em</strong> - rozmiar względem rozmiaru czcionki aktualnego elementu lub elementu rodzica (np. 2em - 2*16px= 32px)</li>
+		<li><strong>rem</strong> - root em,  rozmiar względem domyślnego rozmiaru czcionki elementu &lt;html&gt;, nie dziedziczy rozmiaru po elemencie nadrzędnym </li>
+		<li><strong>%</strong> - procenty, rozmiar zawsze względem elementu rodzica (np. width: 50%; to połowa szerokości elem. nadrz.)</li>
+		<li><strong>vw</strong> - 1% szerokości obszaru widoku (1/100 szerokości np. okna przeglądarki, telefonu)(100 vw - pełna szerokość ekranu)</li>
+		<li><strong>vh</strong> - 1% wysokości obszaru widoku (1/100 wysokości np. okna przeglądarki, telefonu)(100 vh - pełna wysokość ekranu)</li>
+		<li><strong>vmin</strong> - 1% z mniejszego wymiaru (szerokość lub wysokość)(mniejsza z vw lub vh)</li>
+		<li><strong>vmax</strong> - 1% z większego wymiaru (szerokość lub wysokość)(100vmax to pełnoekranowe elementy)</li>
+		<li><strong>ch</strong> - rozmiar względem szerokości "0"</li>
+		<li><strong>fr</strong> - jest to jednostka ułamkowa - 1fr = 1 część dostępnej przestrzeni</li>
+	</ul>
+	
+	<p class="kom">Jednostki względne są używane do stron responsywnych (dopasowujących się do wielkości ekranu, okna przeglądarki)</p>
+</body>
+</html>
